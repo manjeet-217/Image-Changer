@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Changer</title>
+    <style>
+        body{
+            background-color: black;
+            color: white;
+            text-align: center;
+        }
+        .image-container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        .image-container img{
+            height: 300px;
+            width: 500px;
+            border: 2px solid blue;
+            border-radius: 10px;
+        }
+        .image-container h2{
+            background-color: #13219d;
+            color: rgb(100, 137, 196);
+            padding: 10px;
+            border: 1px solid blue;
+            border-radius: 10px;
+            height: 30px;
+            width: 130px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Image Changer</h1>
+    <div class="image-container">
+        <img src="london.jpg" alt="">
+        <h2>London</h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
